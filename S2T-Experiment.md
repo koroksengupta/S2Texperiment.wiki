@@ -1,4 +1,4 @@
-# Welcome to the S2Texperiment wiki!
+# S2T Responsibility!
 
 ## Phase 1: 
 Speech to Text Incorporation<br>
