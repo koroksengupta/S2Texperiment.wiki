@@ -4,7 +4,7 @@
 
 * Bi-gram prediction (https://www.npmjs.com/package/predict-next-word, https://github.com/rickosborne/ngram-java)
 
-****NOTE: Both 1 & 2 fall for better word prediction. ****
+(**NOTE**: Both 1 & 2 fall for better word prediction.)
 
 * Multi-line selection challenge 
 
