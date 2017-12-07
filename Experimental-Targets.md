@@ -1,4 +1,4 @@
-# Targets: 
+ 
 
 * Phoneme (https://en.wikipedia.org/wiki/Phoneme, https://www.wordsapi.com/)
 
