@@ -1,24 +1,17 @@
-# S2T Responsibility!
+# Targets: 
 
-## Phase 1: 
-Speech to Text Incorporation<br>
-It was implemented using the [Web Speech API](https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API)
+* 1) Phoneme (https://en.wikipedia.org/wiki/Phoneme, https://www.wordsapi.com/)
 
-## Phase 2: 
-Tokenize Text<br>
-Responsibility: Madhu
+* 2) Bi-gram prediction (https://www.npmjs.com/package/predict-next-word, https://github.com/rickosborne/ngram-java)
 
-## Phase 3: 
-Select Individual Text for Editing<br>
-Responsibility: Madhu
+**NOTE: Both 1 & 2 fall for better word prediction. **
 
-## Phase 4: 
-Incorporate Pop-up Menu<br>
-Responsibility: Madhu
+* 3) Multi-line selection challenge 
 
-## Phase 5: 
-Integrate Keyboard<br>
-Responsibility: Jakariya
+* 4) Multimodal Editing (Reducing keywords and buttons and understanding different voice commands for single command)
 
-## Phase 6: 
-Text Editing Features Incorporation
+* 5) Multimodal Keyboard Design
+
+* 6) Text Editing Features(base line : google speech on google docs - https://support.google.com/docs/answer/4492226?hl=en)
+
+
